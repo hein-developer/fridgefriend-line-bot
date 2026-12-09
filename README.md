@@ -2,6 +2,14 @@
 
 FridgeFriend is an AI-powered LINE chatbot that helps users manage ingredients, discover recipes, plan meals, and track nutrition.
 
+# Try the Project
+
+LINE Bot: https://line.me/R/ti/p/@643soesy
+
+Live Server: https://fridgefriend-line-bot.onrender.com
+
+GitHub Repository: https://github.com/hein-developer/fridgefriend-line-bot
+
 ## Features
 
 - AI-powered recipe suggestions based on available ingredients
@@ -72,3 +80,17 @@ The application creates `db.json` automatically when needed.
 ## Project Purpose
 
 This project explores how AI can make everyday cooking, ingredient management, and meal planning easier through a conversational chatbot.
+
+## Screenshots
+
+### 1. Welcome & Chatbot Introduction
+![Welcome](screenshots/01-welcome.png)
+
+### 2. AI Ingredient Recognition
+![Ingredient Recognition](screenshots/02-ingredient-recognition.png)
+
+### 3. AI Recipe Recommendations
+![Recipe Recommendations](screenshots/03-recipe-recommendations.png)
+
+### 4. Step-by-Step Cooking Instructions
+![Cooking Instructions](screenshots/04-cooking-instructions.png)
