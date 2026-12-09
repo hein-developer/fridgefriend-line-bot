@@ -84,13 +84,13 @@ This project explores how AI can make everyday cooking, ingredient management, a
 ## Screenshots
 
 ### 1. Welcome & Chatbot Introduction
-![Welcome](screenshots/01-welcome.png)
+![Welcome](fridgefriend-bot/screenshots/01-welcome.png)
 
 ### 2. AI Ingredient Recognition
-![Ingredient Recognition](screenshots/02-ingredient-recognition.png)
+![Ingredient Recognition](fridgefriend-bot/screenshots/02-ingredient-recognition.png)
 
 ### 3. AI Recipe Recommendations
-![Recipe Recommendations](screenshots/03-recipe-recommendations.png)
+![Recipe Recommendations](fridgefriend-bot/screenshots/03-recipe-recommendations.png)
 
 ### 4. Step-by-Step Cooking Instructions
-![Cooking Instructions](screenshots/04-cooking-instructions.png)
+![Cooking Instructions](fridgefriend-bot/screenshots/04-cooking-instructions.png)
